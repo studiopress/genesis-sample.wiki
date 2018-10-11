@@ -9,7 +9,7 @@ Adding wide blocks causes horizontal scroll bars to appear in Chrome/Firefox on 
 
 https://github.com/studiopress/genesis-sample/issues/91.
 
-The workaround at present is to apply `overflow-x: hidden;` to the body or site-container elements.
+The workaround at present is to apply `overflow-x: hidden;` to the body or .site-container elements. We also recommend you use `word-wrap: break-word;` on the .site-container element if overflow is hidden.
 
 ## WordPress gallery styling
 WordPress galleries added via Gutenberg use `ul` for the markup. As StudioPress themes have margin on our content `ul`, this causes the galleries to be shifted to the right instead of centered.
