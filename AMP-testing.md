@@ -15,9 +15,9 @@ Miscellaneous notes on developing AMP for child themes.
 3. Install and active the Genesis AMP plugin fork from this branch:
 `git clone https://github.com/nickcernis/genesis-amp` then `git checkout suppress-theme-fixer`, or download at https://github.com/nickcernis/genesis-amp/archive/suppress-theme-fixer.zip This plugin fixes AMP validation errors in Genesis itself. This functionality will later be moved to Genesis 3.0.
 4. Visit AMP → General at /wp-admin/admin.php?page=amp-options and enable “Transitional” mode.
-You can then view the AMP version of your site by visiting any page and appending ?amp.
+You can then view the AMP version of your site by visiting any page and appending `?amp`.
 
-An alternative is to set the mode to “Native” and follow the steps and plugin here: https://github.com/studiopress/genesis-amp/wiki. This lets you view your site as AMP by default, and view the non-AMP version by appending ?non-amp to the URL.
+An alternative is to set the mode to “Native” and follow the steps and plugin here: https://github.com/studiopress/genesis-amp/wiki. This lets you view your site as AMP by default, and view the non-AMP version by appending `?non-amp` to the URL.
 
 ## Checking for validation errors
 Visit AMP → Validated URLs.
